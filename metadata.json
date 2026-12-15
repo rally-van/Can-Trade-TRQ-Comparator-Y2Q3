@@ -1,0 +1,8 @@
+{
+  "name": "Remix CanTrade TRQ Comparator (Y2 Q3)",
+  "description": "A comparative dashboard for Canadian Tariff Rate Quota (TRQ) utilization for Quota (Dec 30, 2026 to Mar 29, 2027), visualizing differences between FTA and Non-FTA commodities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

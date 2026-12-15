@@ -1,0 +1,2409 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-09-16T16:45:23.448Z",
+  "quarters": {
+    "Y2Q1": {
+      "baselines": {},
+      "beginningNumbers": [],
+      "movements": [
+        {
+          "date": "2026-05-29",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1247400
+        },
+        {
+          "date": "2026-05-29",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Belgium",
+          "delta": 972800
+        },
+        {
+          "date": "2026-05-22",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1343000
+        },
+        {
+          "date": "2026-05-22",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Sweden",
+          "delta": 753300
+        },
+        {
+          "date": "2026-05-07",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 3017700
+        },
+        {
+          "date": "2026-05-07",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 3017700
+        },
+        {
+          "date": "2026-05-05",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 2891900
+        },
+        {
+          "date": "2026-05-05",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Belgium",
+          "delta": 558800
+        },
+        {
+          "date": "2026-05-05",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 934400
+        },
+        {
+          "date": "2026-05-05",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Netherlands",
+          "delta": 836800
+        },
+        {
+          "date": "2026-05-02",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 2471300
+        },
+        {
+          "date": "2026-05-02",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 2363300
+        },
+        {
+          "date": "2026-04-30",
+          "commodity": "Coated Steel Sheet",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 1088500
+        },
+        {
+          "date": "2026-04-30",
+          "commodity": "Coated Steel Sheet",
+          "type": "Non-FTA",
+          "country": "Pakistan",
+          "delta": 744700
+        },
+        {
+          "date": "2026-04-24",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1969200
+        },
+        {
+          "date": "2026-04-24",
+          "commodity": "Coated Steel Sheet",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 726600
+        },
+        {
+          "date": "2026-04-24",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Belgium",
+          "delta": 1067000
+        },
+        {
+          "date": "2026-04-24",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Netherlands",
+          "delta": 583300
+        },
+        {
+          "date": "2026-04-24",
+          "commodity": "Coated Steel Sheet",
+          "type": "Non-FTA",
+          "country": "Thailand",
+          "delta": 726600
+        },
+        {
+          "date": "2026-04-23",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 603800
+        },
+        {
+          "date": "2026-04-23",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 583300
+        },
+        {
+          "date": "2026-04-22",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 913000
+        },
+        {
+          "date": "2026-04-22",
+          "commodity": "Coated Steel Sheet",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 1598800
+        },
+        {
+          "date": "2026-04-22",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Vietnam",
+          "delta": 803600
+        },
+        {
+          "date": "2026-04-22",
+          "commodity": "Coated Steel Sheet",
+          "type": "Non-FTA",
+          "country": "Thailand",
+          "delta": 1598200
+        },
+        {
+          "date": "2026-04-20",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 945500
+        },
+        {
+          "date": "2026-04-20",
+          "commodity": "Coated Steel Sheet",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 5517200
+        },
+        {
+          "date": "2026-04-20",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 799000
+        },
+        {
+          "date": "2026-04-20",
+          "commodity": "Coated Steel Sheet",
+          "type": "Non-FTA",
+          "country": "Türkiye",
+          "delta": 5533400
+        },
+        {
+          "date": "2026-04-16",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1230400
+        },
+        {
+          "date": "2026-04-16",
+          "commodity": "Coated Steel Sheet",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 1637000
+        },
+        {
+          "date": "2026-04-16",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "United Kingdom",
+          "delta": 596700
+        },
+        {
+          "date": "2026-04-16",
+          "commodity": "Coated Steel Sheet",
+          "type": "Non-FTA",
+          "country": "Taiwan",
+          "delta": 1271700
+        },
+        {
+          "date": "2026-04-09",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 933300
+        },
+        {
+          "date": "2026-04-09",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Belgium",
+          "delta": 719100
+        },
+        {
+          "date": "2026-04-06",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 749500
+        },
+        {
+          "date": "2026-04-06",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Sweden",
+          "delta": 723600
+        },
+        {
+          "date": "2026-04-03",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 586500
+        },
+        {
+          "date": "2026-04-02",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1011300
+        },
+        {
+          "date": "2026-04-02",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 884800
+        },
+        {
+          "date": "2026-03-28",
+          "commodity": "Coated Steel Sheet",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 549300
+        },
+        {
+          "date": "2026-03-24",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 2371600
+        },
+        {
+          "date": "2026-03-24",
+          "commodity": "Coated Steel Sheet",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 836700
+        },
+        {
+          "date": "2026-03-24",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Belgium",
+          "delta": 1589200
+        },
+        {
+          "date": "2026-03-24",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Netherlands",
+          "delta": 782400
+        },
+        {
+          "date": "2026-03-21",
+          "commodity": "Coated Steel Sheet",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 577600
+        },
+        {
+          "date": "2026-03-21",
+          "commodity": "Coated Steel Sheet",
+          "type": "Non-FTA",
+          "country": "Türkiye",
+          "delta": 577600
+        },
+        {
+          "date": "2026-03-18",
+          "commodity": "Coated Steel Sheet",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 4809400
+        },
+        {
+          "date": "2026-03-18",
+          "commodity": "Coated Steel Sheet",
+          "type": "Non-FTA",
+          "country": "Taiwan",
+          "delta": 4809400
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1250600
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 1250600
+        },
+        {
+          "date": "2026-05-22",
+          "commodity": "Cold Finished Bars",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 545100
+        },
+        {
+          "date": "2026-05-31",
+          "commodity": "Cold-Rolled Sheet",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 1050300
+        },
+        {
+          "date": "2026-05-31",
+          "commodity": "Cold-Rolled Sheet",
+          "type": "Non-FTA",
+          "country": "Taiwan",
+          "delta": 1011900
+        },
+        {
+          "date": "2026-05-08",
+          "commodity": "Cold-Rolled Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 577700
+        },
+        {
+          "date": "2026-05-08",
+          "commodity": "Cold-Rolled Sheet",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 1904000
+        },
+        {
+          "date": "2026-05-08",
+          "commodity": "Cold-Rolled Sheet",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 560200
+        },
+        {
+          "date": "2026-05-08",
+          "commodity": "Cold-Rolled Sheet",
+          "type": "Non-FTA",
+          "country": "Taiwan",
+          "delta": 1902200
+        },
+        {
+          "date": "2026-04-20",
+          "commodity": "Cold-Rolled Sheet",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 1071700
+        },
+        {
+          "date": "2026-04-20",
+          "commodity": "Cold-Rolled Sheet",
+          "type": "Non-FTA",
+          "country": "Türkiye",
+          "delta": 986700
+        },
+        {
+          "date": "2026-03-18",
+          "commodity": "Cold-Rolled Sheet",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 561900
+        },
+        {
+          "date": "2026-03-18",
+          "commodity": "Cold-Rolled Sheet",
+          "type": "Non-FTA",
+          "country": "Türkiye",
+          "delta": 561900
+        },
+        {
+          "date": "2026-04-06",
+          "commodity": "Hollow Structural Sections",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 648100
+        },
+        {
+          "date": "2026-04-06",
+          "commodity": "Hollow Structural Sections",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 624700
+        },
+        {
+          "date": "2026-03-28",
+          "commodity": "Hollow Structural Sections",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 579300
+        },
+        {
+          "date": "2026-03-28",
+          "commodity": "Hollow Structural Sections",
+          "type": "Non-FTA",
+          "country": "United Arab Emirates",
+          "delta": 557000
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Hollow Structural Sections",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 757100
+        },
+        {
+          "date": "2026-05-22",
+          "commodity": "Hot-Rolled Bar",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 508800
+        },
+        {
+          "date": "2026-05-11",
+          "commodity": "Hot-Rolled Bar",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 550400
+        },
+        {
+          "date": "2026-05-11",
+          "commodity": "Hot-Rolled Bar",
+          "type": "Non-FTA",
+          "country": "Taiwan",
+          "delta": 550400
+        },
+        {
+          "date": "2026-05-08",
+          "commodity": "Hot-Rolled Bar",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 759800
+        },
+        {
+          "date": "2026-05-07",
+          "commodity": "Hot-Rolled Bar",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1923600
+        },
+        {
+          "date": "2026-05-07",
+          "commodity": "Hot-Rolled Bar",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 1842000
+        },
+        {
+          "date": "2026-04-13",
+          "commodity": "Hot-Rolled Bar",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 561100
+        },
+        {
+          "date": "2026-04-09",
+          "commodity": "Hot-Rolled Bar",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 1201900
+        },
+        {
+          "date": "2026-04-09",
+          "commodity": "Hot-Rolled Bar",
+          "type": "Non-FTA",
+          "country": "Taiwan",
+          "delta": 1183200
+        },
+        {
+          "date": "2026-04-03",
+          "commodity": "Hot-Rolled Bar",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 768100
+        },
+        {
+          "date": "2026-03-28",
+          "commodity": "Hot-Rolled Bar",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 762400
+        },
+        {
+          "date": "2026-03-28",
+          "commodity": "Hot-Rolled Bar",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 657200
+        },
+        {
+          "date": "2026-03-18",
+          "commodity": "Hot-Rolled Bar",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 761300
+        },
+        {
+          "date": "2026-03-18",
+          "commodity": "Hot-Rolled Bar",
+          "type": "Non-FTA",
+          "country": "Türkiye",
+          "delta": 503000
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Hot-Rolled Bar",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 994600
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Hot-Rolled Bar",
+          "type": "Non-FTA",
+          "country": "Taiwan",
+          "delta": 772600
+        },
+        {
+          "date": "2026-04-30",
+          "commodity": "Hot-Rolled Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 964000
+        },
+        {
+          "date": "2026-04-30",
+          "commodity": "Hot-Rolled Sheet",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 964000
+        },
+        {
+          "date": "2026-04-24",
+          "commodity": "Hot-Rolled Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1039700
+        },
+        {
+          "date": "2026-04-24",
+          "commodity": "Hot-Rolled Sheet",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 879900
+        },
+        {
+          "date": "2026-04-23",
+          "commodity": "Hot-Rolled Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 599900
+        },
+        {
+          "date": "2026-04-23",
+          "commodity": "Hot-Rolled Sheet",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 581100
+        },
+        {
+          "date": "2026-04-22",
+          "commodity": "Hot-Rolled Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 2315500
+        },
+        {
+          "date": "2026-04-22",
+          "commodity": "Hot-Rolled Sheet",
+          "type": "FTA",
+          "country": "Vietnam",
+          "delta": 2290200
+        },
+        {
+          "date": "2026-04-20",
+          "commodity": "Hot-Rolled Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1301900
+        },
+        {
+          "date": "2026-04-20",
+          "commodity": "Hot-Rolled Sheet",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 1281400
+        },
+        {
+          "date": "2026-04-10",
+          "commodity": "Hot-Rolled Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1100700
+        },
+        {
+          "date": "2026-04-10",
+          "commodity": "Hot-Rolled Sheet",
+          "type": "FTA",
+          "country": "Finland",
+          "delta": 1100700
+        },
+        {
+          "date": "2026-03-24",
+          "commodity": "Hot-Rolled Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 716100
+        },
+        {
+          "date": "2026-04-13",
+          "commodity": "Large Diameter Line Pipe",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 646500
+        },
+        {
+          "date": "2026-04-13",
+          "commodity": "Large Diameter Line Pipe",
+          "type": "Non-FTA",
+          "country": "China",
+          "delta": 646500
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Large Diameter Line Pipe",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 2538300
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Large Diameter Line Pipe",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 2338600
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Line Pipe",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1044400
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Line Pipe",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 607100
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Line Pipe",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 798400
+        },
+        {
+          "date": "2026-04-22",
+          "commodity": "Oil Country Tubular Goods",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 557200
+        },
+        {
+          "date": "2026-04-22",
+          "commodity": "Oil Country Tubular Goods",
+          "type": "Non-FTA",
+          "country": "China",
+          "delta": 557200
+        },
+        {
+          "date": "2026-03-28",
+          "commodity": "Oil Country Tubular Goods",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 967100
+        },
+        {
+          "date": "2026-03-28",
+          "commodity": "Oil Country Tubular Goods",
+          "type": "FTA",
+          "country": "Austria",
+          "delta": 967100
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Oil Country Tubular Goods",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 1056000
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Oil Country Tubular Goods",
+          "type": "Non-FTA",
+          "country": "Thailand",
+          "delta": 823100
+        },
+        {
+          "date": "2026-04-28",
+          "commodity": "Pre-Painted",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": -536400
+        },
+        {
+          "date": "2026-03-28",
+          "commodity": "Pre-Painted",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 5908600
+        },
+        {
+          "date": "2026-03-28",
+          "commodity": "Pre-Painted",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 5360100
+        },
+        {
+          "date": "2026-03-24",
+          "commodity": "Pre-Painted",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 773000
+        },
+        {
+          "date": "2026-03-24",
+          "commodity": "Pre-Painted",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 611000
+        },
+        {
+          "date": "2026-03-21",
+          "commodity": "Pre-Painted",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 769500
+        },
+        {
+          "date": "2026-03-21",
+          "commodity": "Pre-Painted",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 639700
+        },
+        {
+          "date": "2026-03-18",
+          "commodity": "Pre-Painted",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1059400
+        },
+        {
+          "date": "2026-03-18",
+          "commodity": "Pre-Painted",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 1059400
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Pre-Painted",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 14734200
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Pre-Painted",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 2010300
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Pre-Painted",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 13865600
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Pre-Painted",
+          "type": "Non-FTA",
+          "country": "Taiwan",
+          "delta": 2010300
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Rebar",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 9532700
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Rebar",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 7117700
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Rebar",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 1120500
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Rebar",
+          "type": "FTA",
+          "country": "Greece",
+          "delta": 1019100
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Rebar",
+          "type": "FTA",
+          "country": "Portugal",
+          "delta": 7393100
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Rebar",
+          "type": "Non-FTA",
+          "country": "Cambodia",
+          "delta": 3899100
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Rebar",
+          "type": "Non-FTA",
+          "country": "Indonesia",
+          "delta": 3218600
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Standard Pipe",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 3310100
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Standard Pipe",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 1429500
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Standard Pipe",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 2865000
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Standard Pipe",
+          "type": "Non-FTA",
+          "country": "Türkiye",
+          "delta": 1056600
+        },
+        {
+          "date": "2026-05-31",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 3134300
+        },
+        {
+          "date": "2026-05-31",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "France",
+          "delta": 3044100
+        },
+        {
+          "date": "2026-05-27",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 961000
+        },
+        {
+          "date": "2026-05-27",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Sweden",
+          "delta": 770800
+        },
+        {
+          "date": "2026-05-08",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1584700
+        },
+        {
+          "date": "2026-05-08",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 1351500
+        },
+        {
+          "date": "2026-05-07",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 2889300
+        },
+        {
+          "date": "2026-05-07",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 2586100
+        },
+        {
+          "date": "2026-05-05",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 859700
+        },
+        {
+          "date": "2026-05-05",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Sweden",
+          "delta": 763300
+        },
+        {
+          "date": "2026-05-02",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1421000
+        },
+        {
+          "date": "2026-05-02",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 1381000
+        },
+        {
+          "date": "2026-04-30",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1120500
+        },
+        {
+          "date": "2026-04-30",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 666200
+        },
+        {
+          "date": "2026-04-28",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 2027900
+        },
+        {
+          "date": "2026-04-28",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Japan",
+          "delta": 2013300
+        },
+        {
+          "date": "2026-04-23",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 3406200
+        },
+        {
+          "date": "2026-04-23",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Malaysia",
+          "delta": 2878000
+        },
+        {
+          "date": "2026-04-22",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 565200
+        },
+        {
+          "date": "2026-04-22",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Japan",
+          "delta": 551700
+        },
+        {
+          "date": "2026-04-20",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": -12049100
+        },
+        {
+          "date": "2026-04-20",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Australia",
+          "delta": 524200
+        },
+        {
+          "date": "2026-04-20",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "France",
+          "delta": 605600
+        },
+        {
+          "date": "2026-04-20",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": -14698500
+        },
+        {
+          "date": "2026-04-20",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Malaysia",
+          "delta": 1339100
+        },
+        {
+          "date": "2026-04-16",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 3044600
+        },
+        {
+          "date": "2026-04-16",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Australia",
+          "delta": 706100
+        },
+        {
+          "date": "2026-04-16",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Belgium",
+          "delta": 1224600
+        },
+        {
+          "date": "2026-04-16",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 599300
+        },
+        {
+          "date": "2026-04-13",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 15574500
+        },
+        {
+          "date": "2026-04-13",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 15104800
+        },
+        {
+          "date": "2026-04-07",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 2962800
+        },
+        {
+          "date": "2026-04-07",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Japan",
+          "delta": 2656900
+        },
+        {
+          "date": "2026-04-06",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 680700
+        },
+        {
+          "date": "2026-04-06",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Sweden",
+          "delta": 556200
+        },
+        {
+          "date": "2026-04-03",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 725000
+        },
+        {
+          "date": "2026-04-02",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 987000
+        },
+        {
+          "date": "2026-04-02",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 584800
+        },
+        {
+          "date": "2026-03-28",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 11148200
+        },
+        {
+          "date": "2026-03-28",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 6117100
+        },
+        {
+          "date": "2026-03-28",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Malaysia",
+          "delta": 4847400
+        },
+        {
+          "date": "2026-03-24",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 3972600
+        },
+        {
+          "date": "2026-03-24",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 3964000
+        },
+        {
+          "date": "2026-03-21",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 5643400
+        },
+        {
+          "date": "2026-03-21",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 5620800
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Steel Plate",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 961800
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Steel Plate",
+          "type": "Non-FTA",
+          "country": "China",
+          "delta": 872600
+        },
+        {
+          "date": "2026-04-02",
+          "commodity": "Steel Wire",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 623100
+        },
+        {
+          "date": "2026-03-28",
+          "commodity": "Steel Wire",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1945800
+        },
+        {
+          "date": "2026-03-28",
+          "commodity": "Steel Wire",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 761600
+        },
+        {
+          "date": "2026-03-24",
+          "commodity": "Steel Wire",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 614800
+        },
+        {
+          "date": "2026-03-23",
+          "commodity": "Steel Wire",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 608700
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Steel Wire",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1647900
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Steel Wire",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 2185000
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Steel Wire",
+          "type": "FTA",
+          "country": "Vietnam",
+          "delta": 893700
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Steel Wire",
+          "type": "Non-FTA",
+          "country": "Türkiye",
+          "delta": 654100
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Steel Wire",
+          "type": "Non-FTA",
+          "country": "United Arab Emirates",
+          "delta": 1075900
+        },
+        {
+          "date": "2026-05-31",
+          "commodity": "Structural Steel",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": -2054300
+        },
+        {
+          "date": "2026-05-31",
+          "commodity": "Structural Steel",
+          "type": "Non-FTA",
+          "country": "Türkiye",
+          "delta": -2054300
+        },
+        {
+          "date": "2026-04-16",
+          "commodity": "Structural Steel",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1774600
+        },
+        {
+          "date": "2026-04-16",
+          "commodity": "Structural Steel",
+          "type": "FTA",
+          "country": "Korea, Republic of",
+          "delta": 1752000
+        },
+        {
+          "date": "2026-04-09",
+          "commodity": "Structural Steel",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 823300
+        },
+        {
+          "date": "2026-04-09",
+          "commodity": "Structural Steel",
+          "type": "Non-FTA",
+          "country": "Taiwan",
+          "delta": 823200
+        },
+        {
+          "date": "2026-03-18",
+          "commodity": "Structural Steel",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 654800
+        },
+        {
+          "date": "2026-03-18",
+          "commodity": "Structural Steel",
+          "type": "FTA",
+          "country": "Vietnam",
+          "delta": 654800
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Structural Steel",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 1288100
+        },
+        {
+          "date": "2026-03-14",
+          "commodity": "Structural Steel",
+          "type": "Non-FTA",
+          "country": "Taiwan",
+          "delta": 733000
+        },
+        {
+          "date": "2026-05-08",
+          "commodity": "Wire Rod",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 643100
+        },
+        {
+          "date": "2026-04-24",
+          "commodity": "Wire Rod",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 560300
+        },
+        {
+          "date": "2026-04-24",
+          "commodity": "Wire Rod",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 560300
+        },
+        {
+          "date": "2026-04-23",
+          "commodity": "Wire Rod",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 686400
+        },
+        {
+          "date": "2026-04-23",
+          "commodity": "Wire Rod",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 686400
+        },
+        {
+          "date": "2026-04-20",
+          "commodity": "Wire Rod",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 8103900
+        },
+        {
+          "date": "2026-04-20",
+          "commodity": "Wire Rod",
+          "type": "FTA",
+          "country": "Malaysia",
+          "delta": 8103900
+        },
+        {
+          "date": "2026-04-13",
+          "commodity": "Wire Rod",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 882400
+        },
+        {
+          "date": "2026-04-13",
+          "commodity": "Wire Rod",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 614900
+        },
+        {
+          "date": "2026-04-02",
+          "commodity": "Wire Rod",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1222000
+        },
+        {
+          "date": "2026-04-02",
+          "commodity": "Wire Rod",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 1222000
+        }
+      ]
+    },
+    "Y2Q2": {
+      "baselines": {
+        "2026-09-15": {
+          "Hot-Rolled Sheet|FTA|Total": 8443840,
+          "Hot-Rolled Sheet|FTA|Japan": 3425950,
+          "Hot-Rolled Sheet|FTA|Korea, Republic of": 4917360,
+          "Hot-Rolled Sheet|FTA|Poland": 8462,
+          "Hot-Rolled Sheet|FTA|Spain": 92068,
+          "Hot-Rolled Sheet|Non-FTA|Total": 446365,
+          "Hot-Rolled Sheet|Non-FTA|Taiwan": 446365,
+          "Floor Plate|FTA|Total": 0,
+          "Floor Plate|Non-FTA|Total": 0,
+          "Steel Plate|FTA|Total": 27492314,
+          "Steel Plate|FTA|Australia": 5623096,
+          "Steel Plate|FTA|France": 4013272,
+          "Steel Plate|FTA|Germany": 533358,
+          "Steel Plate|FTA|Japan": 4430610,
+          "Steel Plate|FTA|Korea, Republic of": 12710841,
+          "Steel Plate|FTA|Spain": 3626,
+          "Steel Plate|Non-FTA|Total": 1498227,
+          "Steel Plate|Non-FTA|Türkiye": 1498227,
+          "Cold-Rolled Sheet|FTA|Total": 0,
+          "Cold-Rolled Sheet|Non-FTA|Total": 5727637,
+          "Cold-Rolled Sheet|Non-FTA|India": 5664,
+          "Cold-Rolled Sheet|Non-FTA|Pakistan": 164248,
+          "Cold-Rolled Sheet|Non-FTA|Taiwan": 2170825,
+          "Cold-Rolled Sheet|Non-FTA|Türkiye": 3386900,
+          "Tin|FTA|Total": 0,
+          "Tin|Non-FTA|Total": 0,
+          "Coated Steel Sheet|FTA|Total": 588110,
+          "Coated Steel Sheet|FTA|Germany": 13570,
+          "Coated Steel Sheet|FTA|Korea, Republic of": 574540,
+          "Coated Steel Sheet|Non-FTA|Total": 11947472,
+          "Coated Steel Sheet|Non-FTA|China": 60510,
+          "Coated Steel Sheet|Non-FTA|Pakistan": 101482,
+          "Coated Steel Sheet|Non-FTA|South Africa": 41140,
+          "Coated Steel Sheet|Non-FTA|Taiwan": 6097735,
+          "Coated Steel Sheet|Non-FTA|Türkiye": 5646605,
+          "Pre-Painted|FTA|Total": 23763800,
+          "Pre-Painted|FTA|Colombia": 123146,
+          "Pre-Painted|FTA|Germany": 3106400,
+          "Pre-Painted|FTA|Korea, Republic of": 15134806,
+          "Pre-Painted|FTA|Netherlands": 49041,
+          "Pre-Painted|FTA|Vietnam": 5456859,
+          "Pre-Painted|Non-FTA|Total": 166008,
+          "Pre-Painted|Non-FTA|China": 166008,
+          "Rebar|FTA|Total": 0,
+          "Rebar|Non-FTA|Total": 1972534,
+          "Rebar|Non-FTA|India": 1822900,
+          "Rebar|Non-FTA|Taiwan": 149634,
+          "Hot-Rolled Bar|FTA|Total": 2751898,
+          "Hot-Rolled Bar|FTA|Germany": 2730385,
+          "Hot-Rolled Bar|FTA|Korea, Republic of": 21513,
+          "Hot-Rolled Bar|Non-FTA|Total": 3545680,
+          "Hot-Rolled Bar|Non-FTA|Taiwan": 1341888,
+          "Hot-Rolled Bar|Non-FTA|Türkiye": 2203792,
+          "Wire Rod|FTA|Total": 0,
+          "Wire Rod|Non-FTA|Total": 0,
+          "Cold Finished Bars|FTA|Total": 0,
+          "Cold Finished Bars|Non-FTA|Total": 12543,
+          "Cold Finished Bars|Non-FTA|Taiwan": 12543,
+          "Structural Steel|FTA|Total": 2628377,
+          "Structural Steel|FTA|Italy": 5000,
+          "Structural Steel|FTA|Japan": 316500,
+          "Structural Steel|FTA|Korea, Republic of": 156379,
+          "Structural Steel|FTA|Poland": 919,
+          "Structural Steel|FTA|Vietnam": 2149579,
+          "Structural Steel|Non-FTA|Total": 3554288,
+          "Structural Steel|Non-FTA|India": 53526,
+          "Structural Steel|Non-FTA|Taiwan": 984211,
+          "Structural Steel|Non-FTA|Thailand": 1406678,
+          "Structural Steel|Non-FTA|Türkiye": 1109873,
+          "Steel Wire|FTA|Total": 2824721,
+          "Steel Wire|FTA|Greece": 388134,
+          "Steel Wire|FTA|Korea, Republic of": 1388502,
+          "Steel Wire|FTA|Lithuania": 46712,
+          "Steel Wire|FTA|Malaysia": 475200,
+          "Steel Wire|FTA|Vietnam": 526173,
+          "Steel Wire|Non-FTA|Total": 3617629,
+          "Steel Wire|Non-FTA|Algeria": 600628,
+          "Steel Wire|Non-FTA|Cambodia": 97938,
+          "Steel Wire|Non-FTA|China": 1050640,
+          "Steel Wire|Non-FTA|Egypt": 1531355,
+          "Steel Wire|Non-FTA|Indonesia": 48941,
+          "Steel Wire|Non-FTA|Thailand": 209462,
+          "Steel Wire|Non-FTA|Türkiye": 78665,
+          "Stainless Steel Ingots|FTA|Total": 0,
+          "Stainless Steel Ingots|Non-FTA|Total": 0,
+          "Stainless Steel Billets and Blooms|FTA|Total": 0,
+          "Stainless Steel Billets and Blooms|Non-FTA|Total": 0,
+          "Line Pipe|FTA|Total": 2357704,
+          "Line Pipe|FTA|Japan": 13712,
+          "Line Pipe|FTA|Korea, Republic of": 2320773,
+          "Line Pipe|FTA|Malaysia": 23219,
+          "Line Pipe|Non-FTA|Total": 862325,
+          "Line Pipe|Non-FTA|India": 862325,
+          "Oil Country Tubular Goods|FTA|Total": 8432168,
+          "Oil Country Tubular Goods|FTA|Austria": 5024711,
+          "Oil Country Tubular Goods|FTA|Italy": 3281597,
+          "Oil Country Tubular Goods|FTA|Japan": 125860,
+          "Oil Country Tubular Goods|Non-FTA|Total": 1221693,
+          "Oil Country Tubular Goods|Non-FTA|Philippines": 102853,
+          "Oil Country Tubular Goods|Non-FTA|Türkiye": 1118840,
+          "Standard Pipe|FTA|Total": 839251,
+          "Standard Pipe|FTA|Brunei": 22291,
+          "Standard Pipe|FTA|Japan": 130201,
+          "Standard Pipe|FTA|Korea, Republic of": 20610,
+          "Standard Pipe|FTA|Malaysia": 195736,
+          "Standard Pipe|FTA|Vietnam": 470413,
+          "Standard Pipe|Non-FTA|Total": 9149715,
+          "Standard Pipe|Non-FTA|China": 1959459,
+          "Standard Pipe|Non-FTA|India": 1496465,
+          "Standard Pipe|Non-FTA|Indonesia": 866209,
+          "Standard Pipe|Non-FTA|Qatar": 167900,
+          "Standard Pipe|Non-FTA|Taiwan": 1937911,
+          "Standard Pipe|Non-FTA|Thailand": 816753,
+          "Standard Pipe|Non-FTA|Türkiye": 1905018,
+          "Large Diameter Line Pipe|FTA|Total": 0,
+          "Large Diameter Line Pipe|Non-FTA|Total": 0,
+          "Piling Pipe|FTA|Total": 0,
+          "Piling Pipe|Non-FTA|Total": 0,
+          "Hollow Structural Sections|FTA|Total": 1259741,
+          "Hollow Structural Sections|FTA|Finland": 122660,
+          "Hollow Structural Sections|FTA|Japan": 633857,
+          "Hollow Structural Sections|FTA|Portugal": 77,
+          "Hollow Structural Sections|FTA|United Kingdom": 21130,
+          "Hollow Structural Sections|FTA|Vietnam": 482017,
+          "Hollow Structural Sections|Non-FTA|Total": 1033411,
+          "Hollow Structural Sections|Non-FTA|China": 779684,
+          "Hollow Structural Sections|Non-FTA|Pakistan": 77100,
+          "Hollow Structural Sections|Non-FTA|Taiwan": 176627
+        },
+        "2026-09-16": {
+          "Hot-Rolled Sheet|FTA|Total": 8443840,
+          "Hot-Rolled Sheet|FTA|Japan": 3425950,
+          "Hot-Rolled Sheet|FTA|Korea, Republic of": 4917360,
+          "Hot-Rolled Sheet|FTA|Poland": 8462,
+          "Hot-Rolled Sheet|FTA|Spain": 92068,
+          "Hot-Rolled Sheet|Non-FTA|Total": 446365,
+          "Hot-Rolled Sheet|Non-FTA|Taiwan": 446365,
+          "Floor Plate|FTA|Total": 0,
+          "Floor Plate|Non-FTA|Total": 0,
+          "Steel Plate|FTA|Total": 28130197,
+          "Steel Plate|FTA|Australia": 5623096,
+          "Steel Plate|FTA|France": 4013272,
+          "Steel Plate|FTA|Germany": 765654,
+          "Steel Plate|FTA|Japan": 4430610,
+          "Steel Plate|FTA|Korea, Republic of": 12710841,
+          "Steel Plate|FTA|Spain": 3626,
+          "Steel Plate|Non-FTA|Total": 1989137,
+          "Steel Plate|Non-FTA|Türkiye": 1498227,
+          "Cold-Rolled Sheet|FTA|Total": 0,
+          "Cold-Rolled Sheet|Non-FTA|Total": 5727637,
+          "Cold-Rolled Sheet|Non-FTA|India": 5664,
+          "Cold-Rolled Sheet|Non-FTA|Pakistan": 164248,
+          "Cold-Rolled Sheet|Non-FTA|Taiwan": 2170825,
+          "Cold-Rolled Sheet|Non-FTA|Türkiye": 3386900,
+          "Tin|FTA|Total": 0,
+          "Tin|Non-FTA|Total": 0,
+          "Coated Steel Sheet|FTA|Total": 3930810,
+          "Coated Steel Sheet|FTA|Germany": 13570,
+          "Coated Steel Sheet|FTA|Korea, Republic of": 574540,
+          "Coated Steel Sheet|Non-FTA|Total": 18119926,
+          "Coated Steel Sheet|Non-FTA|China": 61664,
+          "Coated Steel Sheet|Non-FTA|Pakistan": 101482,
+          "Coated Steel Sheet|Non-FTA|South Africa": 41140,
+          "Coated Steel Sheet|Non-FTA|Taiwan": 6097735,
+          "Coated Steel Sheet|Non-FTA|Türkiye": 5646605,
+          "Pre-Painted|FTA|Total": 23763800,
+          "Pre-Painted|FTA|Colombia": 123146,
+          "Pre-Painted|FTA|Germany": 3106400,
+          "Pre-Painted|FTA|Korea, Republic of": 15134806,
+          "Pre-Painted|FTA|Netherlands": 49041,
+          "Pre-Painted|FTA|Vietnam": 5456859,
+          "Pre-Painted|Non-FTA|Total": 464739,
+          "Pre-Painted|Non-FTA|China": 464739,
+          "Rebar|FTA|Total": 8471179,
+          "Rebar|Non-FTA|Total": 1972534,
+          "Rebar|Non-FTA|India": 1822900,
+          "Rebar|Non-FTA|Taiwan": 149634,
+          "Hot-Rolled Bar|FTA|Total": 2751898,
+          "Hot-Rolled Bar|FTA|Germany": 2730385,
+          "Hot-Rolled Bar|FTA|Korea, Republic of": 21513,
+          "Hot-Rolled Bar|Non-FTA|Total": 4425151,
+          "Hot-Rolled Bar|Non-FTA|Taiwan": 2221359,
+          "Hot-Rolled Bar|Non-FTA|Türkiye": 2203792,
+          "Wire Rod|FTA|Total": 680854,
+          "Wire Rod|Non-FTA|Total": 0,
+          "Cold Finished Bars|FTA|Total": 0,
+          "Cold Finished Bars|Non-FTA|Total": 12543,
+          "Cold Finished Bars|Non-FTA|Taiwan": 12543,
+          "Structural Steel|FTA|Total": 2628377,
+          "Structural Steel|FTA|Italy": 5000,
+          "Structural Steel|FTA|Japan": 316500,
+          "Structural Steel|FTA|Korea, Republic of": 156379,
+          "Structural Steel|FTA|Poland": 919,
+          "Structural Steel|FTA|Vietnam": 2149579,
+          "Structural Steel|Non-FTA|Total": 3554288,
+          "Structural Steel|Non-FTA|India": 53526,
+          "Structural Steel|Non-FTA|Taiwan": 984211,
+          "Structural Steel|Non-FTA|Thailand": 1406678,
+          "Structural Steel|Non-FTA|Türkiye": 1109873,
+          "Steel Wire|FTA|Total": 3102599,
+          "Steel Wire|FTA|Greece": 388134,
+          "Steel Wire|FTA|Korea, Republic of": 1388502,
+          "Steel Wire|FTA|Lithuania": 46712,
+          "Steel Wire|FTA|Malaysia": 475200,
+          "Steel Wire|FTA|Vietnam": 526173,
+          "Steel Wire|Non-FTA|Total": 3617629,
+          "Steel Wire|Non-FTA|Algeria": 600628,
+          "Steel Wire|Non-FTA|Cambodia": 97938,
+          "Steel Wire|Non-FTA|China": 1050640,
+          "Steel Wire|Non-FTA|Egypt": 1531355,
+          "Steel Wire|Non-FTA|Indonesia": 48941,
+          "Steel Wire|Non-FTA|Thailand": 209462,
+          "Steel Wire|Non-FTA|Türkiye": 78665,
+          "Stainless Steel Ingots|FTA|Total": 0,
+          "Stainless Steel Ingots|Non-FTA|Total": 0,
+          "Stainless Steel Billets and Blooms|FTA|Total": 0,
+          "Stainless Steel Billets and Blooms|Non-FTA|Total": 0,
+          "Line Pipe|FTA|Total": 2357704,
+          "Line Pipe|FTA|Japan": 13712,
+          "Line Pipe|FTA|Korea, Republic of": 2320773,
+          "Line Pipe|FTA|Malaysia": 23219,
+          "Line Pipe|Non-FTA|Total": 1190526,
+          "Line Pipe|Non-FTA|India": 862325,
+          "Oil Country Tubular Goods|FTA|Total": 8432168,
+          "Oil Country Tubular Goods|FTA|Austria": 5024711,
+          "Oil Country Tubular Goods|FTA|Italy": 3281597,
+          "Oil Country Tubular Goods|FTA|Japan": 125860,
+          "Oil Country Tubular Goods|Non-FTA|Total": 1529663,
+          "Oil Country Tubular Goods|Non-FTA|Philippines": 102853,
+          "Oil Country Tubular Goods|Non-FTA|Türkiye": 1118840,
+          "Standard Pipe|FTA|Total": 2143482,
+          "Standard Pipe|FTA|Brunei": 22291,
+          "Standard Pipe|FTA|Japan": 130201,
+          "Standard Pipe|FTA|Korea, Republic of": 20610,
+          "Standard Pipe|FTA|Malaysia": 195736,
+          "Standard Pipe|FTA|Vietnam": 1724633,
+          "Standard Pipe|Non-FTA|Total": 9149715,
+          "Standard Pipe|Non-FTA|China": 1959459,
+          "Standard Pipe|Non-FTA|India": 1496465,
+          "Standard Pipe|Non-FTA|Indonesia": 866209,
+          "Standard Pipe|Non-FTA|Qatar": 167900,
+          "Standard Pipe|Non-FTA|Taiwan": 1937911,
+          "Standard Pipe|Non-FTA|Thailand": 816753,
+          "Standard Pipe|Non-FTA|Türkiye": 1905018,
+          "Large Diameter Line Pipe|FTA|Total": 0,
+          "Large Diameter Line Pipe|Non-FTA|Total": 0,
+          "Piling Pipe|FTA|Total": 0,
+          "Piling Pipe|Non-FTA|Total": 0,
+          "Hollow Structural Sections|FTA|Total": 1791751,
+          "Hollow Structural Sections|FTA|Finland": 122660,
+          "Hollow Structural Sections|FTA|Japan": 633857,
+          "Hollow Structural Sections|FTA|Portugal": 77,
+          "Hollow Structural Sections|FTA|United Kingdom": 21130,
+          "Hollow Structural Sections|FTA|Vietnam": 1014027,
+          "Hollow Structural Sections|Non-FTA|Total": 1033411,
+          "Hollow Structural Sections|Non-FTA|China": 779684,
+          "Hollow Structural Sections|Non-FTA|Pakistan": 77100,
+          "Hollow Structural Sections|Non-FTA|Taiwan": 176627,
+          "Steel Plate|FTA|Finland": 339470,
+          "Coated Steel Sheet|FTA|Belgium": 1446639,
+          "Coated Steel Sheet|FTA|Finland": 388945,
+          "Coated Steel Sheet|FTA|Netherlands": 1435406,
+          "Rebar|FTA|Germany": 8471179,
+          "Wire Rod|FTA|Germany": 680854,
+          "Steel Plate|Non-FTA|Taiwan": 490910,
+          "Coated Steel Sheet|Non-FTA|Egypt": 6171300,
+          "Line Pipe|Non-FTA|Thailand": 328201,
+          "Oil Country Tubular Goods|Non-FTA|Cambodia": 307970
+        }
+      },
+      "beginningNumbers": [
+        {
+          "date": "2026-09-15",
+          "commodity": "Hot-Rolled Sheet",
+          "country": "Japan",
+          "type": "FTA",
+          "delta": 3425950,
+          "isBeginningNumber": true,
+          "initialVolume": 3425950
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Hot-Rolled Sheet",
+          "country": "Korea, Republic of",
+          "type": "FTA",
+          "delta": 4917360,
+          "isBeginningNumber": true,
+          "initialVolume": 4917360
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Hot-Rolled Sheet",
+          "country": "Taiwan",
+          "type": "Non-FTA",
+          "delta": 446365,
+          "isBeginningNumber": true,
+          "initialVolume": 446365
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Steel Plate",
+          "country": "Australia",
+          "type": "FTA",
+          "delta": 5623096,
+          "isBeginningNumber": true,
+          "initialVolume": 5623096
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Steel Plate",
+          "country": "France",
+          "type": "FTA",
+          "delta": 4013272,
+          "isBeginningNumber": true,
+          "initialVolume": 4013272
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Steel Plate",
+          "country": "Germany",
+          "type": "FTA",
+          "delta": 533358,
+          "isBeginningNumber": true,
+          "initialVolume": 533358
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Steel Plate",
+          "country": "Japan",
+          "type": "FTA",
+          "delta": 4430610,
+          "isBeginningNumber": true,
+          "initialVolume": 4430610
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Steel Plate",
+          "country": "Korea, Republic of",
+          "type": "FTA",
+          "delta": 12710841,
+          "isBeginningNumber": true,
+          "initialVolume": 12710841
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Steel Plate",
+          "country": "Türkiye",
+          "type": "Non-FTA",
+          "delta": 1498227,
+          "isBeginningNumber": true,
+          "initialVolume": 1498227
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Cold-Rolled Sheet",
+          "country": "Taiwan",
+          "type": "Non-FTA",
+          "delta": 2170825,
+          "isBeginningNumber": true,
+          "initialVolume": 2170825
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Cold-Rolled Sheet",
+          "country": "Türkiye",
+          "type": "Non-FTA",
+          "delta": 3386900,
+          "isBeginningNumber": true,
+          "initialVolume": 3386900
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Coated Steel Sheet",
+          "country": "Korea, Republic of",
+          "type": "FTA",
+          "delta": 574540,
+          "isBeginningNumber": true,
+          "initialVolume": 574540
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Coated Steel Sheet",
+          "country": "Taiwan",
+          "type": "Non-FTA",
+          "delta": 6097735,
+          "isBeginningNumber": true,
+          "initialVolume": 6097735
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Coated Steel Sheet",
+          "country": "Türkiye",
+          "type": "Non-FTA",
+          "delta": 5646605,
+          "isBeginningNumber": true,
+          "initialVolume": 5646605
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Pre-Painted",
+          "country": "Germany",
+          "type": "FTA",
+          "delta": 3106400,
+          "isBeginningNumber": true,
+          "initialVolume": 3106400
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Pre-Painted",
+          "country": "Korea, Republic of",
+          "type": "FTA",
+          "delta": 15134806,
+          "isBeginningNumber": true,
+          "initialVolume": 15134806
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Pre-Painted",
+          "country": "Vietnam",
+          "type": "FTA",
+          "delta": 5456859,
+          "isBeginningNumber": true,
+          "initialVolume": 5456859
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Rebar",
+          "country": "India",
+          "type": "Non-FTA",
+          "delta": 1822900,
+          "isBeginningNumber": true,
+          "initialVolume": 1822900
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Hot-Rolled Bar",
+          "country": "Germany",
+          "type": "FTA",
+          "delta": 2730385,
+          "isBeginningNumber": true,
+          "initialVolume": 2730385
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Hot-Rolled Bar",
+          "country": "Taiwan",
+          "type": "Non-FTA",
+          "delta": 1341888,
+          "isBeginningNumber": true,
+          "initialVolume": 1341888
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Hot-Rolled Bar",
+          "country": "Türkiye",
+          "type": "Non-FTA",
+          "delta": 2203792,
+          "isBeginningNumber": true,
+          "initialVolume": 2203792
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Structural Steel",
+          "country": "Japan",
+          "type": "FTA",
+          "delta": 316500,
+          "isBeginningNumber": true,
+          "initialVolume": 316500
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Structural Steel",
+          "country": "Vietnam",
+          "type": "FTA",
+          "delta": 2149579,
+          "isBeginningNumber": true,
+          "initialVolume": 2149579
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Structural Steel",
+          "country": "Taiwan",
+          "type": "Non-FTA",
+          "delta": 984211,
+          "isBeginningNumber": true,
+          "initialVolume": 984211
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Structural Steel",
+          "country": "Thailand",
+          "type": "Non-FTA",
+          "delta": 1406678,
+          "isBeginningNumber": true,
+          "initialVolume": 1406678
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Structural Steel",
+          "country": "Türkiye",
+          "type": "Non-FTA",
+          "delta": 1109873,
+          "isBeginningNumber": true,
+          "initialVolume": 1109873
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Steel Wire",
+          "country": "Greece",
+          "type": "FTA",
+          "delta": 388134,
+          "isBeginningNumber": true,
+          "initialVolume": 388134
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Steel Wire",
+          "country": "Korea, Republic of",
+          "type": "FTA",
+          "delta": 1388502,
+          "isBeginningNumber": true,
+          "initialVolume": 1388502
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Steel Wire",
+          "country": "Malaysia",
+          "type": "FTA",
+          "delta": 475200,
+          "isBeginningNumber": true,
+          "initialVolume": 475200
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Steel Wire",
+          "country": "Vietnam",
+          "type": "FTA",
+          "delta": 526173,
+          "isBeginningNumber": true,
+          "initialVolume": 526173
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Steel Wire",
+          "country": "Algeria",
+          "type": "Non-FTA",
+          "delta": 600628,
+          "isBeginningNumber": true,
+          "initialVolume": 600628
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Steel Wire",
+          "country": "China",
+          "type": "Non-FTA",
+          "delta": 1050640,
+          "isBeginningNumber": true,
+          "initialVolume": 1050640
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Steel Wire",
+          "country": "Egypt",
+          "type": "Non-FTA",
+          "delta": 1531355,
+          "isBeginningNumber": true,
+          "initialVolume": 1531355
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Steel Wire",
+          "country": "Thailand",
+          "type": "Non-FTA",
+          "delta": 209462,
+          "isBeginningNumber": true,
+          "initialVolume": 209462
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Line Pipe",
+          "country": "Korea, Republic of",
+          "type": "FTA",
+          "delta": 2320773,
+          "isBeginningNumber": true,
+          "initialVolume": 2320773
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Line Pipe",
+          "country": "India",
+          "type": "Non-FTA",
+          "delta": 862325,
+          "isBeginningNumber": true,
+          "initialVolume": 862325
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Oil Country Tubular Goods",
+          "country": "Austria",
+          "type": "FTA",
+          "delta": 5024711,
+          "isBeginningNumber": true,
+          "initialVolume": 5024711
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Oil Country Tubular Goods",
+          "country": "Italy",
+          "type": "FTA",
+          "delta": 3281597,
+          "isBeginningNumber": true,
+          "initialVolume": 3281597
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Oil Country Tubular Goods",
+          "country": "Türkiye",
+          "type": "Non-FTA",
+          "delta": 1118840,
+          "isBeginningNumber": true,
+          "initialVolume": 1118840
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Standard Pipe",
+          "country": "Vietnam",
+          "type": "FTA",
+          "delta": 470413,
+          "isBeginningNumber": true,
+          "initialVolume": 470413
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Standard Pipe",
+          "country": "China",
+          "type": "Non-FTA",
+          "delta": 1959459,
+          "isBeginningNumber": true,
+          "initialVolume": 1959459
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Standard Pipe",
+          "country": "India",
+          "type": "Non-FTA",
+          "delta": 1496465,
+          "isBeginningNumber": true,
+          "initialVolume": 1496465
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Standard Pipe",
+          "country": "Indonesia",
+          "type": "Non-FTA",
+          "delta": 866209,
+          "isBeginningNumber": true,
+          "initialVolume": 866209
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Standard Pipe",
+          "country": "Taiwan",
+          "type": "Non-FTA",
+          "delta": 1937911,
+          "isBeginningNumber": true,
+          "initialVolume": 1937911
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Standard Pipe",
+          "country": "Thailand",
+          "type": "Non-FTA",
+          "delta": 816753,
+          "isBeginningNumber": true,
+          "initialVolume": 816753
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Standard Pipe",
+          "country": "Türkiye",
+          "type": "Non-FTA",
+          "delta": 1905018,
+          "isBeginningNumber": true,
+          "initialVolume": 1905018
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Hollow Structural Sections",
+          "country": "Japan",
+          "type": "FTA",
+          "delta": 633857,
+          "isBeginningNumber": true,
+          "initialVolume": 633857
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Hollow Structural Sections",
+          "country": "Vietnam",
+          "type": "FTA",
+          "delta": 482017,
+          "isBeginningNumber": true,
+          "initialVolume": 482017
+        },
+        {
+          "date": "2026-09-15",
+          "commodity": "Hollow Structural Sections",
+          "country": "China",
+          "type": "Non-FTA",
+          "delta": 779684,
+          "isBeginningNumber": true,
+          "initialVolume": 779684
+        }
+      ],
+      "movements": [
+        {
+          "date": "2026-09-16",
+          "commodity": "Coated Steel Sheet",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 6172454
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Coated Steel Sheet",
+          "type": "Non-FTA",
+          "country": "Egypt",
+          "delta": 6171300
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 3342700
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Belgium",
+          "delta": 1446639
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Netherlands",
+          "delta": 1435406
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Coated Steel Sheet",
+          "type": "FTA",
+          "country": "Finland",
+          "delta": 388945
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Rebar",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 8471179
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Rebar",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 8471179
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Standard Pipe",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 1304231
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Standard Pipe",
+          "type": "FTA",
+          "country": "Vietnam",
+          "delta": 1254220
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Hot-Rolled Bar",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 879471
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Hot-Rolled Bar",
+          "type": "Non-FTA",
+          "country": "Taiwan",
+          "delta": 879471
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Wire Rod",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 680854
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Wire Rod",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 680854
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 637883
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Finland",
+          "delta": 339470
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Steel Plate",
+          "type": "FTA",
+          "country": "Germany",
+          "delta": 232296
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Steel Plate",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 490910
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Steel Plate",
+          "type": "Non-FTA",
+          "country": "Taiwan",
+          "delta": 490910
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Hollow Structural Sections",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 532010
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Hollow Structural Sections",
+          "type": "FTA",
+          "country": "Vietnam",
+          "delta": 532010
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Line Pipe",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 328201
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Line Pipe",
+          "type": "Non-FTA",
+          "country": "Thailand",
+          "delta": 328201
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Oil Country Tubular Goods",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 307970
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Oil Country Tubular Goods",
+          "type": "Non-FTA",
+          "country": "Cambodia",
+          "delta": 307970
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Pre-Painted",
+          "type": "Non-FTA",
+          "country": "Total Pool",
+          "delta": 298731
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Pre-Painted",
+          "type": "Non-FTA",
+          "country": "China",
+          "delta": 298731
+        },
+        {
+          "date": "2026-09-16",
+          "commodity": "Steel Wire",
+          "type": "FTA",
+          "country": "Total Pool",
+          "delta": 277878
+        }
+      ]
+    },
+    "Y2Q3": {
+      "baselines": {},
+      "beginningNumbers": [],
+      "movements": []
+    }
+  }
+}
